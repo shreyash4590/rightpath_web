@@ -1,0 +1,88 @@
+.page { padding: 1.5rem 0 3rem; display: flex; flex-direction: column; gap: 1.25rem; }
+
+.header { margin-bottom: 0.25rem; }
+.title    { font-size: 1.4rem; font-weight: 700; }
+.subtitle { font-size: 0.9rem; color: var(--color-text-secondary); margin-top: 0.3rem; }
+
+/* Notification card */
+.notifCard {
+  padding: 1.1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.notifLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex: 1;
+}
+.notifIcon { font-size: 1.5rem; flex-shrink: 0; }
+.notifLeft h3 { font-size: 0.95rem; font-weight: 600; }
+.notifLeft p  { font-size: 0.82rem; color: var(--color-text-secondary); line-height: 1.5; }
+.notifMuted   { font-size: 0.85rem; color: var(--color-text-muted); }
+.notifSuccess { font-size: 0.85rem; color: var(--color-primary-dark); font-weight: 600; }
+.notifError   { font-size: 0.82rem; color: var(--color-danger); max-width: 220px; text-align: right; }
+
+/* Stats row */
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+.statCard {
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.statCardDanger { border-color: var(--color-danger); }
+.statNum { font-size: 1.8rem; font-weight: 700; color: var(--color-primary-dark); line-height: 1; }
+.statCardDanger .statNum { color: var(--color-danger); }
+.statLbl { font-size: 0.78rem; color: var(--color-text-muted); }
+
+/* Alert list */
+.sectionTitle { font-size: 1rem; font-weight: 600; margin-bottom: 0.75rem; }
+.generating {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--color-text-muted);
+  font-size: 0.88rem;
+  padding: 1rem 0;
+}
+.alertList { display: flex; flex-direction: column; gap: 0.6rem; }
+.alertCard {
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  border-left: 3px solid var(--color-danger);
+}
+.alertDot {
+  width: 8px; height: 8px;
+  background: var(--color-danger);
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 6px;
+}
+.alertCard p { font-size: 0.9rem; line-height: 1.6; color: var(--color-text); }
+.empty {
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+/* Weather note */
+.weatherNote {
+  padding: 0.85rem 1.1rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-info);
+  background: var(--color-info-light);
+  border-color: var(--color-info);
+}

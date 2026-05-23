@@ -1,0 +1,53 @@
+.mapWrapper {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.map { border-radius: var(--radius-lg); }
+
+/* Emoji marker bubble */
+.markerBubble {
+  width: 36px;
+  height: 36px;
+  background: #fff;
+  border: 2px solid var(--color-primary);
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  box-shadow: var(--shadow-md);
+}
+/* Counter-rotate the emoji so it stays upright */
+.markerBubble::after {
+  content: attr(data-emoji);
+  transform: rotate(45deg);
+}
+/* We put the emoji directly in the div, so rotate the whole bubble */
+.markerBubble { transform: rotate(-45deg); }
+.markerBubble > * { transform: rotate(45deg); }
+
+/* Override Leaflet popup styles to match our design */
+:global(.leaflet-popup-content-wrapper) {
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-md) !important;
+  border: 1px solid var(--color-border) !important;
+  padding: 0 !important;
+}
+:global(.leaflet-popup-content) { margin: 0 !important; }
+:global(.leaflet-popup-tip-container) { display: none; }
+
+.popup { min-width: 180px; }
+.popupContent {
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+}
+.popupContent strong { font-size: 0.95rem; }
+.popupContent p { color: var(--color-text-secondary); margin: 0; }
+.popupMeta { color: var(--color-text-muted); font-size: 0.78rem; }

@@ -1,0 +1,30 @@
+.banner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  animation: slideDown 0.25s ease;
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-100%); opacity: 0; }
+  to   { transform: translateY(0);     opacity: 1; }
+}
+
+.danger  { background: var(--color-danger-light);  color: var(--color-danger);  border-bottom: 1px solid var(--color-danger); }
+.warning { background: var(--color-warning-light); color: var(--color-warning); border-bottom: 1px solid var(--color-warning); }
+.info    { background: var(--color-info-light);    color: var(--color-info);    border-bottom: 1px solid var(--color-info); }
+
+.icon    { font-size: 1rem; flex-shrink: 0; }
+.message { flex: 1; }
+.dismiss {
+  flex-shrink: 0;
+  font-size: 0.85rem;
+  opacity: 0.6;
+  cursor: pointer;
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+}
+.dismiss:hover { opacity: 1; }
